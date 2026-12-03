@@ -52,11 +52,12 @@ Welcome to the official support hub for **Wicked P.I.** — the kid-friendly gra
 
 ---
 
-## Parental Controls & Parent Zone
+## Privacy Controls & Settings Zone
 
-- Open **HQ** and tap **PARENT ZONE** (or access via Settings) and complete the 3-step adult math verification gate + 2-second hold confirmation.
-- **Rewarded Ad Kill-Switch:** Parents can disable optional bonus video ads with one tap so children play 100% offline/naturally.
-- **In-App Privacy Policy Viewer:** View the full COPPA/GDPR-K privacy summary directly inside the Parent Zone without leaving the app.
+- Open **HQ** and tap **PARENTS & AD-FREE STORE** (or access via Settings) and complete the adult math verification challenge and hold confirmation.
+- **Ad Privacy Choices (Google UMP):** Review or update your Google UMP ad consent choices anytime from Precinct HQ (`Menu -> Ad Privacy Choices`) or the Store overlay when applicable in your region.
+- **Rewarded Ad Toggle:** Disable optional bonus video ads with one tap anytime.
+- **In-App Privacy Policy Viewer:** View the privacy summary directly inside the Store overlay without leaving the app.
 
 ---
 

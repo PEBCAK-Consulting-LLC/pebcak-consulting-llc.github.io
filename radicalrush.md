@@ -26,19 +26,19 @@ permalink: /radicalrush/
 - Fly alongside 4 Robo-Buddy Sidekicks and upgrade kid-friendly toy blasters (*Foam Darts*, *90s Green Slime*, *Mega Rainbow Bubbles*, and *Laser-Tag Prisms*) up to Level 10.
 - Outsmart Saturday-morning cartoon bosses including *Dr. Rewind*, *Baroness Boombox*, and *Lord Dial-Up*!
 
-### 🔒 100% Kid-Safe & Family-Friendly by Design
-- **Zero Personal Data Collection:** No accounts, no logins, no chat, no loot boxes, and zero behavioral tracking (`AD_ID` removed on Android; no ATT/IDFA tracking on iOS).
-- **Free Ad-Free Passes & Hardened Parental Gate:** Earn free 1-Hour & 6-Hour Ad-Free Passes in-app, with all parent settings and optional one-time **Radical Club Pro** (`com.pebcakconsulting.radicalrush.pro.lifetime`) lifetime ad-free unlock protected behind a randomized adult arithmetic Parental Gate.
+### 🔒 Local-First Privacy & Ad-Free Controls
+- **Zero Custom Servers & No Mandatory Accounts:** No logins, no chat, no loot boxes, and zero iOS ATT cross-app tracking (`NSPrivacyTracking = false`).
+- **Google UMP Consent & Ad-Free Passes:** Free-tier ads use Google UMP consent with in-app **Ad Privacy Choices** on the Main Menu. Earn free 1-Hour and 6-Hour Ad-Free Passes in-app, or unlock **Radical Club Pro** (`com.pebcakconsulting.radicalrush.pro.lifetime`) permanently.
 - **Cross-Device Cloud Save Sync:** Sync unlocked vehicles, wraps, coins, Holo-Pogs, leaderboards, and achievements via **Apple iCloud & Game Center** (iOS/iPadOS) or **Google Play Games Services & Android Cloud Backup** (Android).
 
 ---
 
 ## Support & Resources
 
-- [Player & Parent Support Hub]({{ "/radical-rush/support/" | relative_url }})
-- [Privacy Policy (COPPA / Play Families / 4+)]({{ "/radical-rush/privacy/" | relative_url }})
+- [Player Support Hub]({{ "/radical-rush/support/" | relative_url }})
+- [Privacy Policy]({{ "/radical-rush/privacy/" | relative_url }})
 - [Terms of Use (EULA)]({{ "/radical-rush/terms/" | relative_url }})
-- Direct Support Inquiries: [ryan@pebcakconsulting.com](mailto:ryan@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)
+- Direct Support Inquiries: [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)
 
 ---
 

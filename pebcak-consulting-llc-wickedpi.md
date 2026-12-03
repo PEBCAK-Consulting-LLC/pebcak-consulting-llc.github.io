@@ -26,18 +26,18 @@ Dust for pastry powder prints, sweep scenes with a 365nm UV beam, piece together
 ### 📖 Built-In Searchable "How to Play" Detective Field Guide
 Includes an 8-chapter interactive Field Guide with live keyword search, step-by-step navigation, instant skip/exit, and one-tap replay from Precinct HQ or the top HUD (`? GUIDE`).
 
-### 🔒 100% COPPA-Compliant Family-Safe Design
-- **Zero Personal Data Collection:** No accounts, no logins, no chat, and zero behavioral tracking.
-- **Hardened 3-Step Parent Zone:** All optional purchases, restore actions, privacy info, and the Rewarded Ad Kill-Switch are protected behind a multi-step adult math verification gate.
+### 🔒 Local-First Privacy & Transparent Ad Controls
+- **Zero Custom Servers & No Mandatory Accounts:** No logins, no chat, preset callsigns only, and zero iOS ATT cross-app tracking (`NSPrivacyTracking = false`).
+- **Google UMP Consent & Ad-Free Controls:** Free-tier ads use Google UMP consent with in-app **Ad Privacy Choices** in Precinct HQ and Store settings, plus a Rewarded Ad toggle and optional **Lifetime Ad-Free Unlock**.
 
 ---
 
 ## Support & Resources
 
-- [Support & Parent Hub]({{ "/wickedpi/support/" | relative_url }})
+- [Support Hub]({{ "/wickedpi/support/" | relative_url }})
 - [Privacy Policy]({{ "/wickedpi/privacy/" | relative_url }})
 - [Terms of Service (EULA)]({{ "/wickedpi/terms/" | relative_url }})
-- Direct Support Inquiries: [ryan@pebcakconsulting.com](mailto:ryan@pebcakconsulting.com)
+- Direct Support Inquiries: [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)
 
 ---
 

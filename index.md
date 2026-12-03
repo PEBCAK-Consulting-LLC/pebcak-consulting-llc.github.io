@@ -43,15 +43,15 @@ A wholesome, kid-friendly overworld animal rescue and sanctuary adventure built 
 - **[Terms of Service]({{ "/farmfriends/terms/" | relative_url }})**
 
 ### [Wicked P.I.]({{ "/wickedpi/" | relative_url }})
-A family-friendly teen-noir graphic-novel detective mystery adventure set in a 100% food-based Mini-Boston for iOS, iPadOS, and Android. Design your own Kiwi Fruit detective and callsign, soar across 6 Boston food districts as a flapping Kiwi Bird, uncover large-print clues across 26 handcrafted mysteries, and crack forensic lab puzzles with strict COPPA-compliant local-first privacy.
+A teen-noir graphic-novel detective mystery adventure set in a 100% food-based Mini-Boston for iOS, iPadOS, and Android. Design your own Kiwi Fruit detective and callsign, soar across 9 Boston food districts as a flapping Kiwi Bird, uncover clues across 40 handcrafted mysteries, and crack forensic lab puzzles with local-first storage and Google UMP ad privacy controls.
 
 - **[Product Overview & Features]({{ "/wickedpi/" | relative_url }})**
-- **[Support & Parent Hub]({{ "/wickedpi/support/" | relative_url }})**
+- **[Support Hub]({{ "/wickedpi/support/" | relative_url }})**
 - **[Privacy Policy]({{ "/wickedpi/privacy/" | relative_url }})**
 - **[Terms of Service]({{ "/wickedpi/terms/" | relative_url }})**
 
 ### [Mepp: Mise en Place]({{ "/mepp/" | relative_url }})
-A calm, 100% on-device personal operating system for daily quests, streaks, annual and quarterly goals, decision calibration, custom metrics, guided weekly reviews, mood and journal reflection, reading library, 15-minute time blocks, and personal CRM across Android, Wear OS, iPhone, and Apple Watch — sealed inside a SQLCipher AES-256 vault with zero PEBCAK backend servers. *(Adapted from the open-source [`saw-your-packet/mepp`](https://github.com/saw-your-packet/mepp){:rel="noopener noreferrer"} project under the MIT License.)*
+A calm, 100% on-device personal operating system for daily quests, streaks, annual and quarterly goals, decision calibration, custom metrics, guided weekly reviews, mood and journal reflection, reading library, 15-minute time blocks, and personal CRM across Android, Wear OS, iPhone, and Apple Watch, sealed inside a SQLCipher AES-256 vault with zero PEBCAK backend servers. *(Adapted from the open-source [`saw-your-packet/mepp`](https://github.com/saw-your-packet/mepp){:rel="noopener noreferrer"} project under the MIT License.)*
 
 - **[Product Overview & Features]({{ "/mepp/" | relative_url }})**
 - **[Support & User Hub]({{ "/mepp/support/" | relative_url }})**
@@ -59,9 +59,17 @@ A calm, 100% on-device personal operating system for daily quests, streaks, annu
 - **[Terms of Service]({{ "/mepp/terms/" | relative_url }})**
 
 ### [Radical Rush]({{ "/radical-rush/" | relative_url }})
-A neon-soaked 90s cartoon 24-vehicle endless stunt runner built for iOS, iPadOS, and Android at up to 120Hz. Carve across 5 arcade lanes, spark Elevated Neon Grind Rails, warp into the 7-second Sky-Warp Cloud Bonus Stage, team up with 4 Robo-Buddy Sidekicks, and outsmart Saturday-morning cartoon bosses with strict COPPA and Google Play Families child-safe privacy.
+A neon-soaked 90s cartoon 24-vehicle endless stunt runner built for iOS, iPadOS, and Android at up to 120Hz. Carve across 5 arcade lanes, spark Elevated Neon Grind Rails, warp into the 7-second Sky-Warp Cloud Bonus Stage, team up with 4 Robo-Buddy Sidekicks, and outsmart Saturday-morning cartoon bosses with local-first saves and Google UMP ad privacy controls.
 
 - **[Product Overview & Features]({{ "/radical-rush/" | relative_url }})**
-- **[Support & Parent Hub]({{ "/radical-rush/support/" | relative_url }})**
+- **[Support Hub]({{ "/radical-rush/support/" | relative_url }})**
 - **[Privacy Policy]({{ "/radical-rush/privacy/" | relative_url }})**
 - **[Terms of Use]({{ "/radical-rush/terms/" | relative_url }})**
+
+### [PEBCAK Puzzles]({{ "/pebcak-puzzles/" | relative_url }})
+An offline-ready digital travel activity book with 30 variety puzzle modes and 1,200 pre-verified pages across Easy, Difficult, and Frustrating tiers for iPhone, iPad, and Android, featuring universal pinch-to-zoom, Global Black & White mode, and Google UMP ad privacy controls.
+
+- **[Product Overview & Features]({{ "/pebcak-puzzles/" | relative_url }})**
+- **[Support Hub]({{ "/pebcak-puzzles/support/" | relative_url }})**
+- **[Privacy Policy]({{ "/pebcak-puzzles/privacy/" | relative_url }})**
+- **[Terms of Use]({{ "/pebcak-puzzles/terms/" | relative_url }})**

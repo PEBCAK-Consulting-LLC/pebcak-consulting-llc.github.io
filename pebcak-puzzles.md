@@ -29,18 +29,18 @@ permalink: /pebcak-puzzles/
 ### 🛂 Travel Passport, Flight-Hours Odometer & Trophy Road
 - Earn **36 Travel Passport Stamps**, **60 Merit Badges**, **50 Traveler Ranks**, **Flight-Hours Chests**, **Daily Travel Bounties**, and **Weekly 7-Stop Expeditions**—all playable 100% offline with zero timers or loot boxes.
 
-### 🔒 100% Family-Safe & Zero Behavioral Tracking
-- **Zero Personal Data Collection:** No accounts, no logins, no chat, and zero behavioral tracking (`AD_ID` removed on Android; zero ATT/IDFA tracking on iOS).
-- **Free Ad-Free Flight Passes & Hardened Parental Gate:** Claim free 1-Hour & 6-Hour Ad-Free Flight Passes (including an offline Airplane-Mode pass), or unlock **PEBCAK Puzzles Pro** (`com.pebcakconsulting.pebcakpuzzles.pro.lifetime`) forever behind an adult arithmetic Parental Gate.
+### 🔒 Local-First Privacy & Transparent Ad Controls
+- **Zero Custom Servers & No Mandatory Accounts:** All gameplay runs offline on your device with zero logins, zero chat, and zero iOS ATT cross-app tracking (`NSPrivacyTracking = false`).
+- **Google UMP Consent & Ad-Free Flight Passes:** Free-tier ads use Google UMP consent with in-app **Ad Privacy Choices** in Settings. Claim free 1-Hour and 6-Hour Ad-Free Flight Passes (including an offline Airplane-Mode pass), or unlock **PEBCAK Puzzles Pro** (`com.pebcakconsulting.pebcakpuzzles.pro.lifetime`) permanently.
 
 ---
 
 ## Support & Legal Resources
 
-- [Player & Parent Support Hub]({{ "/pebcak-puzzles/support/" | relative_url }})
-- [Privacy Policy (COPPA / Play Families / 4+)]({{ "/pebcak-puzzles/privacy/" | relative_url }})
+- [Player Support Hub]({{ "/pebcak-puzzles/support/" | relative_url }})
+- [Privacy Policy]({{ "/pebcak-puzzles/privacy/" | relative_url }})
 - [Terms of Use (EULA)]({{ "/pebcak-puzzles/terms/" | relative_url }})
-- Direct Support Inquiries: [ryan@pebcakconsulting.com](mailto:ryan@pebcakconsulting.com)
+- Direct Support Inquiries: [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)
 
 ---
 
