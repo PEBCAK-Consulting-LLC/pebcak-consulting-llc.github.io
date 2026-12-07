@@ -50,3 +50,5 @@ exclude:
   - ".env*"
   - ".DS_Store"
   - ".kiro/"
+  - "README.md"
+  - "LICENSE"
