@@ -7,7 +7,7 @@ permalink: /radical-rush/privacy/
 # Radical Rush: Privacy Policy
 
 **Effective Date:** November 18, 2026  
-**Last Updated:** December 2, 2026  
+**Last Updated:** December 12, 2026  
 **Application:** Radical Rush / Radical Rush 90s (`com.pebcakconsulting.radicalrush`, iOS, iPadOS, Android)  
 **Publisher:** PEBCAK Consulting LLC  
 **Developer Contact:** [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)  
@@ -16,42 +16,44 @@ permalink: /radical-rush/privacy/
 
 ## 1. Executive Summary
 
-PEBCAK Consulting LLC ("we", "us", or "our") builds **Radical Rush** with local-first gameplay and clear privacy controls:
+PEBCAK Consulting LLC ("we", "us", or "our") builds **Radical Rush** as a family-friendly mixed-audience arcade runner with local-first gameplay, a first-launch Neutral Age Screen, and clear privacy controls:
 
 - **Zero Custom Servers & Zero Personal Accounts:** We operate zero custom backend servers and never request, collect, store, or transmit names, email addresses, phone numbers, photos, contacts, microphone audio, camera input, or precise geographic location.
 - **No Logins & No Social Chat:** All gameplay works offline without registration, sign-in walls, free-text chat, or user-generated content.
+- **First-Launch Neutral Age Screen (COPPA & Google Play Families Policy):** On first launch, before any advertising or game-service SDK initializes, the app asks for birth month and year on a neutral screen. The birth month and year are evaluated ephemerally in device memory and immediately discarded; they are never stored or transmitted.
 - **No iOS Cross-App Tracking (`NSPrivacyTracking = false`):** On iOS and iPadOS, Apple App Tracking Transparency (`IDFA`) is never requested or accessed.
-- **Transparent Ad Consent (Google UMP):** On the free tier, optional advertisements are served by Google AdMob after gathering consent via the Google User Messaging Platform (**UMP**) SDK where required, with an in-app **Ad Privacy Choices** control on the Main Menu.
 
 ---
 
 ## 2. Information Processed & Stored
 
-### A. Local Save Integrity & Optional Platform Cloud Sync
-- **Data Stored:** Unlocked cartoon vehicles, paint wraps, blaster levels, coins, career points, Holo-Pogs, daily quest progress, and audio or accessibility preferences.
+### A. Local Save Integrity & Optional Platform Cloud Sync (Ages 13+ Only)
+- **Data Stored Locally:** Unlocked cartoon vehicles, paint wraps, blaster levels, coins, career points, Holo-Pogs, daily quest progress, audio or accessibility preferences, and a device-local boolean flag indicating whether the age screen has been completed.
 - **Local Security:** Stored locally inside the app sandbox with cryptographic HMAC-SHA256 integrity verification backed by **Apple Keychain** (iOS/iPadOS) or **Android Keystore** (Android).
-- **Optional Platform Cloud Sync:** If your device is signed into **Apple iCloud / Game Center** (iOS/iPadOS) or **Google Play Games Services / Android Auto Backup** (Android), your save progress, high-score leaderboards, and achievements sync directly through Apple's or Google's native platform services under their respective privacy policies. PEBCAK Consulting LLC never receives or stores your Apple ID, Google account, or save payloads on any external server.
+- **Under-13 Local-Only Protection:** When a player is under 13, all saves and trophies remain strictly on-device. Cloud save sync, global leaderboards, and social game services are disabled and never transmit data off the device.
+- **Optional Platform Cloud Sync (Ages 13+):** For players aged 13 and older whose device is signed into **Apple iCloud / Game Center** (iOS/iPadOS) or **Google Play Games Services / Android Auto Backup** (Android), save progress, high-score leaderboards, and achievements may sync directly through Apple's or Google's native platform services under their respective privacy policies. PEBCAK Consulting LLC never receives or stores your Apple ID, Google account, or save payloads on any external server.
 
-### B. Advertising, UMP Consent & Ad-Free Passes (Free Tier Only)
-- **Partner:** Google AdMob (Google Mobile Ads SDK) with Google User Messaging Platform (**UMP**) consent management.
-- **Delayed Initialization:** Measurement and SDK startup remain paused (`GADDelayAppMeasurementInit = true` on iOS; `DELAY_APP_MEASUREMENT_INIT = true` on Android) until UMP consent flow completion on the free tier, and never initialize when a permanent ad-free entitlement is active.
-- **Data Handled by AdMob (Free Tier Only):** When ads are active on the free tier, the Google Mobile Ads SDK may collect and process your Google Advertising ID (`AD_ID` on Android; contextual non-tracking ads with `NSPrivacyTracking = false` on iOS/iPadOS), coarse IP-derived location, ad-interaction events (impressions and clicks), and SDK diagnostics for ad delivery, measurement, and fraud prevention, subject to your UMP consent choices in the EEA, UK, Switzerland, and applicable US states.
+### B. Advertising, Neutral Age Routing & Ad-Free Passes (Free Tier Only)
+- **Partner:** Google AdMob (Google Mobile Ads SDK), a Google Play Families Self-Certified Ads SDK, with Google User Messaging Platform (**UMP**) consent management for general audiences (13+).
+- **Pre-Initialization Gating:** Measurement and SDK startup remain paused (`GADDelayAppMeasurementInit = true` on iOS; `DELAY_APP_MEASUREMENT_INIT = true` on Android) until the Neutral Age Screen completes, and never initialize when a permanent ad-free entitlement is active.
+- **Players Under 13 (Child-Directed Mode):** Before `MobileAds` initializes, the app configures `AgeRestrictedTreatment.child` and `MaxAdContentRating.g`, and every ad request passes `nonPersonalizedAds: true`. Google AdMob serves only contextual, non-personalized, G-rated Families-compliant ads with device Advertising IDs withheld. Behavioral consent prompts are never shown to children.
+- **Players Aged 13+ (General-Audience Mode):** On the free tier, the app runs the Google User Messaging Platform (**UMP**) consent flow where required (EEA, UK, Switzerland, and applicable US states) and applies `MaxAdContentRating.t`. Subject to your UMP consent choices, Google Mobile Ads may process your Android Advertising ID (`AD_ID` on Android; contextual non-tracking ads with `NSPrivacyTracking = false` on iOS/iPadOS), coarse IP-derived location, ad-interaction events (impressions and clicks), and SDK diagnostics for ad delivery, measurement, and fraud prevention.
 - **Partner Disclosures:** See [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites){:rel="noopener noreferrer"} and the [Google Privacy Policy](https://policies.google.com/privacy){:rel="noopener noreferrer"}.
 - **User Controls & Permanent Ad Removal:**
-  - Tap **PRIVACY** or **Ad Privacy Choices** inside the Main Menu (when applicable in your region) to review or update your UMP consent preferences at any time.
+  - Players aged 13+ can tap **PRIVACY** or **Ad Privacy Choices** inside the Main Menu or Settings (when applicable in their region) to review or update UMP consent preferences at any time.
   - Reset or delete your Advertising ID in **Android Settings -> Security & privacy -> Privacy -> Ads**.
   - Activate free **1-Hour** or **6-Hour Ad-Free Passes** in-app, or permanently disable all advertisements via the one-time **Radical Club Pro** unlock (`com.pebcakconsulting.radicalrush.pro.lifetime`).
 
-### C. In-App Purchases
+### C. In-App Purchases & Parental Gate
 - **Platform Billing:** All purchases and restores (`com.pebcakconsulting.radicalrush.pro.lifetime` and `com.pebcakconsulting.radicalrush.starterpack`) are processed exclusively by **Apple StoreKit 2** (iOS/iPadOS) or **Google Play Billing** (Android). PEBCAK Consulting LLC never sees or stores payment card numbers or billing addresses.
-- **Verification Gate:** Store purchase actions, external links, and **Restore Purchases** buttons are protected behind an arithmetic verification prompt to prevent accidental taps.
+- **Parental Verification Gate:** For players under 13, all store purchase buttons and **Restore Purchases** actions are locked behind a randomized adult arithmetic verification challenge (`ParentalGateDialog`).
 
 ---
 
 ## 3. Children's Privacy & Data Deletion
 
-- **General Audience Policy:** Radical Rush is a general-audience arcade runner (`13+` on Google Play) and is not directed to children under 13 (or under 16 in applicable jurisdictions). We do not knowingly collect personal information from children. If you believe a child has sent personal information via a support email, please contact [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) and we will delete that correspondence promptly.
-- **Local & Cloud Data Deletion:** You can delete all local game progress at any time by uninstalling *Radical Rush* or clearing app storage in device settings, and you can manage or delete platform cloud save data directly in your Apple iCloud / Game Center or Google Play Games account settings.
+- **COPPA, GDPR-K & Google Play Families Compliance:** Radical Rush welcomes both families/children and older players as a mixed-audience game. We do not knowingly collect, store, or share personal information from children under 13 (or under the applicable digital age of consent). Birth month and year entered on the Neutral Age Screen are never persisted or transmitted. If you are a parent or guardian and believe your child has sent personal information via a support email, please contact [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) and we will delete that correspondence promptly.
+- **Local & Cloud Data Deletion:** You can delete all local game progress and reset the Neutral Age Screen at any time by uninstalling *Radical Rush* or clearing app storage in device settings. Players aged 13+ can also manage or delete platform cloud save data directly in their Apple iCloud / Game Center or Google Play Games account settings.
 
 ---
 

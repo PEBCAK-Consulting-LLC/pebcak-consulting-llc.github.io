@@ -7,7 +7,7 @@ permalink: /privacy/
 # PEBCAK Consulting LLC - Privacy Policy
 
 **Effective Date:** October 1, 2026  
-**Last Updated:** December 2, 2026  
+**Last Updated:** December 12, 2026  
 **Applications Covered:** Layer8Focus (`com.pebcakconsulting.layer8focus`, Android, Wear OS, iOS, iPadOS, watchOS, macOS, visionOS)  
 **Publisher:** PEBCAK Consulting LLC  
 **Contact Email:** [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [layer8focus@pebcakconsulting.com](mailto:layer8focus@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)  
@@ -18,12 +18,13 @@ permalink: /privacy/
 
 ---
 
-## Portfolio Ad Consent Summary (`PEBCAK Puzzles`, `Radical Rush`, `Wicked P.I.`, `Mepp`)
+## Portfolio Ad Consent Summary (`PEBCAK Puzzles`, `Wicked P.I.`, `Mepp`, `Radical Rush`)
 
-**PEBCAK Puzzles**, **Radical Rush**, **Wicked P.I.**, and **Mepp** are general-audience applications (`13+` on Google Play) with local-first storage and zero custom backend servers:
+**PEBCAK Puzzles**, **Wicked P.I.**, and **Mepp** are general-audience applications (`13+` on Google Play) with local-first storage and zero custom backend servers:
 
 - **Zero Custom Servers, Zero Mandatory Accounts & Zero PII:** Gameplay and vaults run locally on your device without registration or sign-in walls.
 - **Google UMP Ad Consent & Delayed SDK Startup:** On the free tier, Google AdMob waits for Google User Messaging Platform (**UMP**) consent gathering (`GADDelayAppMeasurementInit = true` on iOS; `DELAY_APP_MEASUREMENT_INIT = true` on Android), uses `AD_ID` on Android and contextual non-tracking ads on iOS (`NSPrivacyTracking = false`), and exposes an in-app **Ad Privacy Choices** setting where required.
+- **Mixed-Audience Family Arcade Game:** **Radical Rush** (`com.pebcakconsulting.radicalrush`) welcomes both families/children and older players using a first-launch Neutral Age Screen prior to any SDK initialization (`AgeRestrictedTreatment.child`, `MaxAdContentRating.g`, `nonPersonalizedAds = true`, local-only saves, and parent-gated IAP for under-13 players; Google UMP consent for 13+). See the standalone **[Radical Rush Privacy Policy]({{ "/radical-rush/privacy/" | relative_url }})**.
 - **COPPA Child-Directed Game:** **Farm Friends: Overworld Rescue** remains strictly child-directed (`AgeRestrictedTreatment.child`, `MaxAdContentRating.g`, `nonPersonalizedAds = true`, `AD_ID` removed on Android). See its standalone **[Farm Friends Privacy Policy]({{ "/farmfriends/privacy/" | relative_url }})**.
 
 ---
