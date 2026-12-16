@@ -7,7 +7,7 @@ permalink: /radical-rush/privacy/
 # Radical Rush: Privacy Policy
 
 **Effective Date:** November 18, 2026  
-**Last Updated:** December 12, 2026  
+**Last Updated:** December 16, 2026  
 **Application:** Radical Rush / Radical Rush 90s (`com.pebcakconsulting.radicalrush`, iOS, iPadOS, Android)  
 **Publisher:** PEBCAK Consulting LLC  
 **Developer Contact:** [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)  
@@ -34,13 +34,15 @@ PEBCAK Consulting LLC ("we", "us", or "our") builds **Radical Rush** as a family
 - **Optional Platform Cloud Sync (Ages 13+):** For players aged 13 and older whose device is signed into **Apple iCloud / Game Center** (iOS/iPadOS) or **Google Play Games Services / Android Auto Backup** (Android), save progress, high-score leaderboards, and achievements may sync directly through Apple's or Google's native platform services under their respective privacy policies. PEBCAK Consulting LLC never receives or stores your Apple ID, Google account, or save payloads on any external server.
 
 ### B. Advertising, Neutral Age Routing & Ad-Free Passes (Free Tier Only)
-- **Partner:** Google AdMob (Google Mobile Ads SDK), a Google Play Families Self-Certified Ads SDK, with Google User Messaging Platform (**UMP**) consent management for general audiences (13+).
-- **Pre-Initialization Gating:** Measurement and SDK startup remain paused (`GADDelayAppMeasurementInit = true` on iOS; `DELAY_APP_MEASUREMENT_INIT = true` on Android) until the Neutral Age Screen completes, and never initialize when a permanent ad-free entitlement is active.
-- **Players Under 13 (Child-Directed Mode):** Before `MobileAds` initializes, the app configures `AgeRestrictedTreatment.child` and `MaxAdContentRating.g`, and every ad request passes `nonPersonalizedAds: true`. Google AdMob serves only contextual, non-personalized, G-rated Families-compliant ads with device Advertising IDs withheld. Behavioral consent prompts are never shown to children.
-- **Players Aged 13+ (General-Audience Mode):** On the free tier, the app runs the Google User Messaging Platform (**UMP**) consent flow where required (EEA, UK, Switzerland, and applicable US states) and applies `MaxAdContentRating.t`. Subject to your UMP consent choices, Google Mobile Ads may process your Android Advertising ID (`AD_ID` on Android; contextual non-tracking ads with `NSPrivacyTracking = false` on iOS/iPadOS), coarse IP-derived location, ad-interaction events (impressions and clicks), and SDK diagnostics for ad delivery, measurement, and fraud prevention.
-- **Partner Disclosures:** See [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites){:rel="noopener noreferrer"} and the [Google Privacy Policy](https://policies.google.com/privacy){:rel="noopener noreferrer"}.
+- **Partners:** **Unity LevelPlay (Unity Technologies / ironSource Ads)** on `v2.0.1+` builds, and **Google AdMob (Google Mobile Ads SDK)** with Google User Messaging Platform (**UMP**) consent management on earlier builds (`v2.0.0` and prior, and optionally as a future mediated bidder).
+- **Pre-Initialization Gating:** Advertising and measurement SDK startup remain paused until the Neutral Age Screen completes (on `v2.0.1+`, `LevelPlay.init` is only called after age verification; on earlier AdMob builds, `GADDelayAppMeasurementInit = true` on iOS and `DELAY_APP_MEASUREMENT_INIT = true` on Android), and never initialize when a permanent ad-free entitlement is active.
+- **Players Under 13 (Child-Directed Protection):**
+  - On **Unity LevelPlay builds (`v2.0.1+`)**, the third-party advertising SDK is **not initialized at all** for under-13 sessions; zero third-party ads are requested or displayed, and only on-device PEBCAK house info cards appear.
+  - On **earlier Google AdMob builds (`v2.0.0` and prior)**, before `MobileAds` initializes, the app configures `AgeRestrictedTreatment.child` and `MaxAdContentRating.g`, and every ad request passes `nonPersonalizedAds: true` so only contextual, non-personalized, G-rated Families-compliant ads serve with Advertising IDs withheld. Behavioral consent prompts are never shown to children.
+- **Players Aged 13+ (General-Audience Mode):** On the free tier, the app applies `MaxAdContentRating.t` / `is_child_directed = false` and passes applicable privacy consent flags (GDPR and US state `do_not_sell` / Google UMP where required). Subject to your consent choices, the active ad SDK (Unity LevelPlay / ironSource Ads, or Google Mobile Ads on earlier builds) may process your Android Advertising ID (`AD_ID` on Android; contextual non-tracking ads with `NSPrivacyTracking = false` on iOS/iPadOS), coarse IP-derived location, ad-interaction events (impressions and clicks), and SDK diagnostics for ad delivery, measurement, and fraud prevention.
+- **Partner Disclosures:** See the [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy){:rel="noopener noreferrer"}, [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites){:rel="noopener noreferrer"}, and the [Google Privacy Policy](https://policies.google.com/privacy){:rel="noopener noreferrer"}.
 - **User Controls & Permanent Ad Removal:**
-  - Players aged 13+ can tap **PRIVACY** or **Ad Privacy Choices** inside the Main Menu or Settings (when applicable in their region) to review or update UMP consent preferences at any time.
+  - Players aged 13+ can tap **PRIVACY** or **Ad Privacy Choices** inside the Main Menu or Settings to review or update ad privacy and consent preferences (GDPR/CCPA on `v2.0.1+`, or Google UMP on earlier builds where applicable) at any time.
   - Reset or delete your Advertising ID in **Android Settings -> Security & privacy -> Privacy -> Ads**.
   - Activate free **1-Hour** or **6-Hour Ad-Free Passes** in-app, or permanently disable all advertisements via the one-time **Radical Club Pro** unlock (`com.pebcakconsulting.radicalrush.pro.lifetime`).
 
