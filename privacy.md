@@ -7,7 +7,7 @@ permalink: /privacy/
 # PEBCAK Consulting LLC - Privacy Policy
 
 **Effective Date:** October 1, 2026  
-**Last Updated:** December 16, 2026  
+**Last Updated:** December 17, 2026  
 **Applications Covered:** Layer8Focus (`com.pebcakconsulting.layer8focus`, Android, Wear OS, iOS, iPadOS, watchOS, macOS, visionOS)  
 **Publisher:** PEBCAK Consulting LLC  
 **Contact Email:** [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com) | [layer8focus@pebcakconsulting.com](mailto:layer8focus@pebcakconsulting.com) | [sonofagl1tch@pebcakconsulting.com](mailto:sonofagl1tch@pebcakconsulting.com)  
@@ -24,7 +24,7 @@ permalink: /privacy/
 
 - **Zero Custom Servers, Zero Mandatory Accounts & Zero PII:** Gameplay and vaults run locally on your device without registration or sign-in walls.
 - **Google UMP Ad Consent & Delayed SDK Startup:** On the free tier, Google AdMob waits for Google User Messaging Platform (**UMP**) consent gathering (`GADDelayAppMeasurementInit = true` on iOS; `DELAY_APP_MEASUREMENT_INIT = true` on Android), uses `AD_ID` on Android and contextual non-tracking ads on iOS (`NSPrivacyTracking = false`), and exposes an in-app **Ad Privacy Choices** setting where required.
-- **Mixed-Audience Family Arcade Game:** **Radical Rush** (`com.pebcakconsulting.radicalrush`) uses a first-launch Neutral Age Screen prior to any SDK initialization so under-13 players stay local-only with parent-gated IAP (skipping third-party ad SDK initialization on Unity LevelPlay `v2.0.1+` builds, and using child-directed `G`-rated non-personalized ads on earlier AdMob builds). Players aged 13+ receive **Unity LevelPlay (Unity Technologies / ironSource Ads)** on `v2.0.1+` builds or Google AdMob on earlier builds, with applicable privacy consent controls. See the standalone **[Radical Rush Privacy Policy]({{ "/radical-rush/privacy/" | relative_url }})**.
+- **General-Audience Arcade Game (`Radical Rush`):** **Radical Rush** (`com.pebcakconsulting.radicalrush`) is a general-audience game (`13+` on Google Play) that retains a first-launch Neutral Age Screen as a safeguard prior to any SDK initialization so players who indicate they are under 13 stay local-only with parent-gated IAP (skipping third-party ad SDK initialization on Unity LevelPlay `v2.0.1+` builds, and using child-directed `G`-rated non-personalized ads on earlier AdMob builds). Players aged 13+ receive **Unity LevelPlay (Unity Technologies: Unity Ads and ironSource Ads)** on `v2.0.1+` builds (or Google AdMob on earlier builds, and optionally as a future mediated bidder) with applicable privacy consent controls; on Android, Unity Ads also checks installed app-store packages and processes device/user identifiers, coarse location, ad-interaction and usage telemetry, diagnostics, and Play Billing purchase-history signals as detailed in the standalone **[Radical Rush Privacy Policy]({{ "/radical-rush/privacy/" | relative_url }})**.
 - **COPPA Child-Directed Game:** **Farm Friends: Overworld Rescue** remains strictly child-directed (`AgeRestrictedTreatment.child`, `MaxAdContentRating.g`, `nonPersonalizedAds = true`, `AD_ID` removed on Android). See its standalone **[Farm Friends Privacy Policy]({{ "/farmfriends/privacy/" | relative_url }})**.
 
 ---
