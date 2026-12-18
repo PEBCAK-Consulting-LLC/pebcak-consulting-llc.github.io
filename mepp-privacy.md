@@ -4,11 +4,11 @@ title: Mepp - Privacy Policy
 permalink: /mepp/privacy/
 ---
 
-# Mepp: Mise en Place — Privacy Policy
+# Mepp: Mise en Place - Privacy Policy
 
 **Effective Date:** November 2, 2026  
-**Last Updated:** November 2, 2026  
-**Application:** Mepp: Mise en Place (`com.pebcakconsulting.mepp` — Android, Wear OS, iOS, watchOS)  
+**Last Updated:** December 17, 2026  
+**Application:** Mepp: Mise en Place (`com.pebcakconsulting.mepp`, Android, Wear OS, iOS, watchOS)  
 **Publisher:** PEBCAK Consulting LLC  
 **Developer Contact:** [mepp@pebcakconsulting.com](mailto:mepp@pebcakconsulting.com) | [support@pebcakconsulting.com](mailto:support@pebcakconsulting.com)  
 
@@ -41,13 +41,20 @@ PEBCAK Consulting LLC ("we", "us", or "our") designs **Mepp: Mise en Place** und
 - **Transport:** Transmitted strictly peer-to-peer between your paired phone and watch via Google Play Services Wearable Data Layer (`Wearable.DataClient` / `MessageClient`) or Apple `WatchConnectivity`. The Mepp Wear OS module declares **zero** `android.permission.INTERNET` permission.
 
 ### D. Advertising & Optional Ad-Free Passes (Free Tier Only)
-- **Partner:** Google AdMob (Google Mobile Ads SDK) with Google User Messaging Platform (**UMP**) consent management.
-- **Data Handled by AdMob (Free Tier Only):** When ads are active on the free tier, the Google Mobile Ads SDK may collect and share your device advertising identifier (`AD_ID` on Android; contextual non-tracking ads with `NSPrivacyTracking = false` on iOS), coarse IP-derived location, app ad-interaction events (impressions/clicks), and SDK diagnostics for advertising, analytics, and fraud prevention, gated by UMP user consent in the EEA, UK, and applicable jurisdictions. Vault contents are **never** accessible to the ad SDK.
-- **Partner Disclosures:** Learn more at [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites){:rel="noopener noreferrer"} and the [Google Privacy Policy](https://policies.google.com/privacy){:rel="noopener noreferrer"}.
+- **Primary Partner (`v1.5.1+`):** **Unity LevelPlay** (Unity Technologies: **Unity Ads** and **ironSource Ads**) with a dormant **Google AdMob** mediated adapter bundled for optional future fallback (disabled in mediation unless activated; earlier `v1.5.0` and prior builds use Google AdMob directly with Google UMP). Companion targets (`MeppFocus` widgets, `MeppWatch` Apple Watch, and Wear OS) never load or initialize ad SDKs.
+- **Data Handled by Unity LevelPlay, Unity Ads, and (if active) Google AdMob (Free Tier Only):** When ads are active on the free tier, the ad mediation and network SDKs may collect and share:
+  - Device and user identifiers (`AD_ID` and App Set ID on Android; IDFV and contextual non-tracking signals with `NSPrivacyTracking = false` on iOS),
+  - Coarse IP-derived location,
+  - App ad-interaction and usage telemetry (impressions, clicks, and session diagnostics),
+  - Installed app-store package checks on Android (used by Unity Ads for ad delivery and fraud prevention),
+  - Store purchase-history signals (non-PII entitlement/transaction signals for ad attribution and fraud prevention), and
+  - SDK crash logs and performance diagnostics.
+  All ad network traffic is encrypted in transit over HTTPS/TLS. Encrypted vault contents are **never** accessible to any ad SDK.
+- **Partner Disclosures:** Learn more at the [Unity Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy){:rel="noopener noreferrer"}, [ironSource / LevelPlay Privacy Policy](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/){:rel="noopener noreferrer"}, [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites){:rel="noopener noreferrer"}, and the [Google Privacy Policy](https://policies.google.com/privacy){:rel="noopener noreferrer"}.
 - **User Controls & Permanent Ad Removal:**
   - Watch an optional short rewarded video anytime to activate a **1-Hour** or **6-Hour Ad-Free Pass**.
-  - Manage ad privacy/consent in **Settings** or reset/delete your Advertising ID in **Android Settings → Security & privacy → Privacy → Ads**.
-  - Purchase **Mepp Ad-Free Lifetime** (`com.pebcakconsulting.mepp.pro.lifetime`) once to permanently prevent Google Mobile Ads SDK initialization (`DELAY_APP_MEASUREMENT_INIT = true`).
+  - Manage ad privacy/consent in **Settings -> Ad Privacy Choices** (GDPR/CCPA opt-out and UMP consent where applicable) or reset/delete your Advertising ID in **Android Settings → Security & privacy → Privacy → Ads**.
+  - Purchase **Mepp Ad-Free Lifetime** (`com.pebcakconsulting.mepp.pro.lifetime`) once to permanently skip all ad SDK initialization (`DELAY_APP_MEASUREMENT_INIT = true` / `GADDelayAppMeasurementInit = true`).
 
 ### E. In-App Purchases & Tip Jar
 - **Billing Providers:** Processed exclusively by **Google Play Billing** (Android) or **Apple StoreKit 2** (iOS) for `com.pebcakconsulting.mepp.pro.lifetime`, `com.pebcakconsulting.mepp.tip.coffee`, and `com.pebcakconsulting.mepp.tip.lunch`.
